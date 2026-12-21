@@ -1,0 +1,52 @@
+{
+  "name": "clipboard-auto",
+  "version": "0.1.0",
+  "description": "Environment-aware clipboard writer: detects Web or mini-program runtimes and copies text with the best available API.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "clipboard",
+    "clipboard-auto",
+    "copy",
+    "mini-program",
+    "wechat",
+    "alipay",
+    "typescript",
+    "browser"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/imlishiyuan/clipboard-auto.git"
+  },
+  "homepage": "https://github.com/imlishiyuan/clipboard-auto#readme",
+  "bugs": {
+    "url": "https://github.com/imlishiyuan/clipboard-auto/issues"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.0.0"
+  }
+}
